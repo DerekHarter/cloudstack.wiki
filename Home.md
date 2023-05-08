@@ -1,4 +1,4 @@
 Welcome to the cloudstack wiki!
 
-- [References](References)
-- [Working Notes](Working Notes)
+- [References](wiki/References)
+- [Working Notes](wiki/Working-Notes)
