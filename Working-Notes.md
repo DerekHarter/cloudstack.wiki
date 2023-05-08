@@ -2,7 +2,7 @@
 
 ## HarterHome prototyping / notes
 
-- [cloudstack 4.12? CentOS 7 Spring 2021](working-notest-install-spring-2021)
+- [cloudstack 4.12? CentOS 7 Spring 2021](working-notes-install-spring-2021)
 - [cloudstack 4.18 Ubuntu 22.04 V1 05/02/2022](working-notes-install-01)
 - [cloudstack 4.17 Ubuntu 22.04  05/04/2022](working-notes-install02)
 - [cloudstack 4.18 CentOS 7  05/05/2022](working-notes-install03)
