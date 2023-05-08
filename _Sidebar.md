@@ -1,5 +1,5 @@
-# [Home](wiki/Home)
+# [Home](Home)
 
-# [References](wiki/References)
+# [References](References)
 
-# [Working Notes](wiki/Working-Notes)
+# [Working Notes](Working-Notes)
