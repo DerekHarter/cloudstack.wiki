@@ -6,7 +6,7 @@
 
 # SSL Certificate Setup
 
-- [Using a SSL Certificate for the Console Proxy]https://docs.cloudstack.apache.org/en/latest/adminguide/systemvm.html#using-a-ssl-certificate-for-the-console-proxy)
+- [Using a SSL Certificate for the Console Proxy](https://docs.cloudstack.apache.org/en/latest/adminguide/systemvm.html#using-a-ssl-certificate-for-the-console-proxy)
 - [How to create a Self-Signed SSL Certificate for Apache in Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-22-04)
 - [Or also/instead use Leo's note site section on setting up ssl certificates](https://leo.leung.xyz/wiki/CloudStack#Enable_SSL)
 
