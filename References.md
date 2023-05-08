@@ -12,6 +12,7 @@
 
 # Ansible CloudStack 
 
+- [Deploying Cloudstack with Ansible](http://docs.cloudstack.apache.org/en/latest/developersguide/ansible.html]
 
 # Server Install Media used
 - [Ubuntu 22.04 server](https://ubuntu.com/download/server)
