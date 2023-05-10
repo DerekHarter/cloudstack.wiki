@@ -1,12 +1,18 @@
 # Ansible Prototyping 
 
-The following ansible configuration was create on 05/08/2023.  The target
+The following ansible configuration was created on 05/08/2023.  The target
 system is my home HarterNet network, with 2 machines
 
 | name    | ip          | roles                    |
 |---------|-------------|--------------------------|
 | cloud01 | 192.168.0.3 | manager, database, agent |
 | cloud02 | 192.168.0.4 | agent                    |
+
+We are using the following source, mainly, as a starting point for configuring
+ansible deoplyment of CloudStack.  This reference shows some examples
+deployting on an old cloudstack version (like 4.2 going by the cloudstack repo url shown).
+
+- [Deploying Cloudstack with Ansible](http://docs.cloudstack.apache.org/en/latest/developersguide/ansible.html)
 
 
 # Installing Ansible
