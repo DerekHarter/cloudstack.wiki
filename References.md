@@ -17,3 +17,7 @@
 # Server Install Media used
 - [Ubuntu 22.04 server](https://ubuntu.com/download/server)
 - [Apache QuickInstallation instuctions](http://docs.cloudstack.apache.org/en/latest/quickinstallationguide/qig.html#)[CentOS 7.9](http://isoredirect.centos.org/centos/7/isos/x86_64/)
+
+# Miscellaneous
+
+- [Ubuntu 22.04 autoinstall over PXE](https://www.molnar-peter.hu/en/ubuntu-jammy-netinstall-pxe.html)

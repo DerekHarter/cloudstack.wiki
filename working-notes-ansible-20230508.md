@@ -69,40 +69,27 @@ ansible roles.
 
 1. Install Ubuntu 22.04 server on all nodes.  Make sure default cloudstack agent can
    be sshed into with the default password.
-2. Run 'ssh-injection.sh' script for each node to setup ssh access for the ansible
-   playbooks management.
+2. Run generate secrets script.
 3. Run deploy-cloudstack playbook.
 4. If/when deployment fully succeeds, run setup-cloudstack playbook
 
 ```
 $ cd ~/repos/cloudstack/ansible/harternet-config-01
 
-$ ./ssh-injection.sh cloud01
-$ ./ssh-injection.sh cloud02
+$ ./generate-secrets.sh
 
 $ ansible-playbook deploy-cloudstack.yml
 $ ansible-playbook setup-cloudstack.yml
 ```
 
-
-Currently the `ssh-injection` script expects that a user named
-`cloudstack` that uses password `cloudstack` exists on the 
-indicated node.  The script injects the ansible management
-ssh key as an authorized key to the root account of the host,
-and performs a few other tasks.  The cloudstack user
-is deleted by the deployment, so it is only needed
-for this step to inject the key.  The ubuntu 22.04
-install does have an ability to specify an ssh identity,
-which might be a bit faster to use, though I suspect
-it injects the key to the admin user you
-create, while cloudstack install notes mostly assume
-we are running from root user.
-
-I believe that we can actually do all of the shell script
-tasks in ansible, since we can specify the user and how
-to log in.  So may remove the script and try and add 
-it to the playbook for all hosts in the inventory
-in future.
+The first step in a new deployment is to generate
+management ssh keys and other passwords /
+encryption keys used by the cloudstack
+deployment.  The script currently generates
+a ssh key (required) and generates random
+passwords.  In future we may want to add options
+for the random generation an/or allow to skip
+or set our own values.
 
 The deployment playbook performs all of the
 basic quick install tasks.  Currently it defines
@@ -126,3 +113,5 @@ cloud management process, through which
 we should be able to add and configure all
 of the entities just as we can from the
 management UI.
+
+
