@@ -115,3 +115,19 @@ of the entities just as we can from the
 management UI.
 
 
+# Tasks
+
+## Backup and Restore mysql database
+
+Useful for testing, and maybe before trying a major change?  Idea is to take
+a snapshot of a good state, try something, and if configuration screws up
+then restore back the database state.
+
+List all databases
+
+```
+$ mysql -u root -p
+password:
+mysql> show databases;
+
+```
